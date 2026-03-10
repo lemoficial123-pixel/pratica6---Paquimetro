@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="scripts.js"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<header>
+    <h1>Paquimetro</h1>
+    <table>
+        <tr>
+            <td>Valor</td>
+            <td>Tempo</td>
+        </tr>
+        <tr>
+            <td>R$1,00</td>
+            <td>30 minutos</td>
+        </tr>
+        <tr>
+            <td>R$1,75</td>
+            <td>60 minutos</td>
+        </tr>
+        <tr>
+            <td>R$3,00</td>
+            <td>120 minutos (tempo máximo)</td>
+        </tr>
+    </table>
+</header>
+<body>
+    <label for="tempoUsado">Quanto tempo você ficou?(minutos)</label>
+    <input type= "number" id = "tempoUsado">
+    <button onclick="app.calculartempo()">Calcular</button>
+    <p id="valorPagar"></p>
+    
+    <div id="pagamento" style="display:none;"> 
+        <label for="valorPago">Quanto você vai pagar?</label>
+        <input type="number" name="valorPago" id="valorPago" step="0.01">
+        <button onclick="app.calcularPagamento()">Pagar</button>
+    </div>
+    <p id="resultado"></p>
+</body>
+</html>
